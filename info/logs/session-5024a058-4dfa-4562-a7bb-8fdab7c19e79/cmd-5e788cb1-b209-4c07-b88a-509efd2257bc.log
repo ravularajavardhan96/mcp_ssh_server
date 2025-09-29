@@ -1,0 +1,9 @@
+command: ls -la
+commandId: cmd-5e788cb1-b209-4c07-b88a-509efd2257bc
+sessionId: session-5024a058-4dfa-4562-a7bb-8fdab7c19e79
+status: success
+start: 2025-09-27T04:39:28.283Z
+end: 2025-09-27T04:39:28.722Z
+
+output:
+Simulated output for "ls -la" on session session-5024a058-4dfa-4562-a7bb-8fdab7c19e79

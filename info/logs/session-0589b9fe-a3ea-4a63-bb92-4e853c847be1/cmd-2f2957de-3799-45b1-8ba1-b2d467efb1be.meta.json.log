@@ -1,0 +1,8 @@
+{
+  "commandId": "cmd-2f2957de-3799-45b1-8ba1-b2d467efb1be",
+  "sessionId": "session-0589b9fe-a3ea-4a63-bb92-4e853c847be1",
+  "command": "ls -la",
+  "start": "2025-09-29T15:34:38.019Z",
+  "status": "success",
+  "end": "2025-09-29T15:34:39.739Z"
+}

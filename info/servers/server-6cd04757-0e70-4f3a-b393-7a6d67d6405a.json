@@ -1,0 +1,14 @@
+{
+  "serverId": "server-6cd04757-0e70-4f3a-b393-7a6d67d6405a",
+  "hostname": "example.com",
+  "port": 22,
+  "username": "raj",
+  "createdAt": "2025-09-27T10:35:12.840Z",
+  "credentialStored": false,
+  "status": "unknown",
+  "lastTest": {
+    "time": "2025-09-27T10:35:53.435Z",
+    "success": true,
+    "message": "Simulated connection successful"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "serverId": "server-140609f4-4be5-4243-b97f-07097b93213c",
+  "hostname": "example.com",
+  "port": 22,
+  "username": "raj",
+  "createdAt": "2025-09-27T11:02:57.144Z",
+  "credentialStored": false,
+  "status": "unknown"
+}
